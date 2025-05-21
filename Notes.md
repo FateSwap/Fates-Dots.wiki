@@ -1,4 +1,5 @@
-# Bash Scripting
+# Bash Scripting ![image](https://github.com/user-attachments/assets/b2d7cd0b-5e50-4a74-b417-21efedfd0456)
+
         --This is the Bash section--
         # Used to check if a PROGRAM is installed
         if ! command -v PROGRAM 2>&1 >/dev/null 
@@ -53,13 +54,15 @@
         https://github.com/tonybanters/Nvim
         ## NEXT ##
 
-# Fish Shell
+# Fish Shell ![image](https://github.com/user-attachments/assets/6cb252f1-3625-488c-8ecb-cfd69608d7d9)
+
         --This is the Fish Shell section--
         # Change theme using .theme file
         fish_config theme save "THEMENAME"
         ## NEXT ## 
 
-# Nix/Nixos 
+# Nix/Nixos ![image](https://github.com/user-attachments/assets/211b03eb-c45e-4452-a02d-0ce1562ff2f6)
+
         --This is the Nix/Nixos section--
         # Nix overrides for custom package source
         environment.systemPackages  = [
