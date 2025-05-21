@@ -6,7 +6,6 @@
           exit 1
       fi
       ##
-      ##
 
       # Bash if statements | can be nested
       if [ condition ]; then
@@ -14,35 +13,36 @@
       else
           command
       fi
+      ##
 
-          # Bash if directory exists
-          if [ -d /path/to/directory ]; then
-              echo "Directory exists."
-          else
-              echo "Directory doesn't exist."
-          fi
+      # Bash if directory exists
+      if [ -d /path/to/directory ]; then
+          echo "Directory exists."
+      else
+          echo "Directory doesn't exist."
+      fi
+      ##
 
-          # Bash if directory doesnt exist
-          if [ ! -d /path/to/directory ]; then
-              echo "Directory doesn't exist."
-          else
-              echo "Directory exists."
-          fi
-          # More info available at https://linuxsimply.com/bash-scripting-tutorial/conditional-statements/if/check-if-directory-exists/
-          ##
-          ##
+      # Bash if directory doesnt exist
+      if [ ! -d /path/to/directory ]; then
+          echo "Directory doesn't exist."
+      else
+          echo "Directory exists."
+      fi
+      # More info available at https://linuxsimply.com/bash-scripting-tutorial/conditional-statements/if/check-if-directory-exists/
+      ##
 
 # Vim/Nvim 
-    # Create file in vim :Ex (vim file explorer) | might be useable elsewhere
-    :!touch FILENAME
+      # Create file in vim :Ex (vim file explorer) | might be useable elsewhere
+      :!touch FILENAME
 
-     # Vim file explorer
-     :Ex
+      # Vim file explorer
+      :Ex
 
-     # Copy all to clipboard
-     :%y+
+      # Copy all to clipboard
+      :%y+
 
-     # TonyBanters repo for nvim binds
-     https://github.com/tonybanters/Nvim
-     ##
-     ##
+      # TonyBanters repo for nvim binds
+      https://github.com/tonybanters/Nvim
+      ##
+
