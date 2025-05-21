@@ -59,7 +59,7 @@
         fish_config theme save "THEMENAME"
         ## NEXT ## 
 
-# Nix/Nixos
+# Nix/Nixos 
         --This is the Nix/Nixos section--
         # Nix overrides for custom package source
         environment.systemPackages  = [
