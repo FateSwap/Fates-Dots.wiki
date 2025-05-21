@@ -1,4 +1,4 @@
-# Bash Scripting ![image](https://github.com/user-attachments/assets/09678637-f793-41f0-bd01-5590d7ed40ba)
+# Bash Scripting ![image](https://github.com/user-attachments/assets/a113e830-69cc-4628-9fb2-06fd1e805d04)
         --This is the Bash section--
         # Used to check if a PROGRAM is installed
         if ! command -v PROGRAM 2>&1 >/dev/null 
