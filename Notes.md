@@ -33,7 +33,8 @@
         # More info available at https://linuxsimply.com/bash-scripting-tutorial/conditional-statements/if/check-if-directory-exists/
         ## NEXT ##
 
-# Vim/Nvim
+# Vim/Nvim ![image](https://github.com/user-attachments/assets/068f0ce1-2691-4899-9f44-d4eefa2bc37e)
+
         --This is the Vin/Nvim section--
         # Create file in vim :Ex (vim file explorer) | might be useable elsewhere
         :!touch FILENAME
@@ -59,7 +60,7 @@
         fish_config theme save "THEMENAME"
         ## NEXT ## 
 
-# Nix/Nixos nf-linux-nixos
+# Nix/Nixos 
         --This is the Nix/Nixos section--
         # Nix overrides for custom package source
         environment.systemPackages  = [
