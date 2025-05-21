@@ -1,4 +1,4 @@
-**# Bash Scripting**
+# Bash Scripting
       # Used to check if a PROGRAM is installed
       if ! command -v PROGRAM 2>&1 >/dev/null 
       then
