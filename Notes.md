@@ -1,1 +1,0 @@
-Start of the notes page, hopefully this is easy
