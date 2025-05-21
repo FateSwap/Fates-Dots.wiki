@@ -1,5 +1,5 @@
 # Bash Scripting
-        **# This is the Bash section**
+        **This is the Bash section**
         # Used to check if a PROGRAM is installed
         if ! command -v PROGRAM 2>&1 >/dev/null 
         then
