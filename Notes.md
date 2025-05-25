@@ -41,6 +41,13 @@
         # File explorer
         :Ex
 
+        # Edit between
+
+        ci' - change inside the single quotes
+        ci" - change inside the single quotes
+        ciw - change inside a word
+        ci( - change inside parentheses
+    
         # Command effects all lines
         :%
         
