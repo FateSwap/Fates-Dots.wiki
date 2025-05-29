@@ -7,6 +7,9 @@
             exit 1
         fi
         ##
+
+        # Send command output to NULL aka no output
+        2>&1 >/dev/null # at the end of command
         
         # Bash if statements | can be nested
         if [ condition ]; then
