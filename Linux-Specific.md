@@ -58,6 +58,9 @@
         :y+
 
         # These can be combined | :%y+ = yank all to clipboard
+
+        # Add new line after pattern or symbol ( In this case its } )
+        :%s/}/\0\r/g
         
         # TonyBanters repo for nvim binds
         https://github.com/tonybanters/Nvim
