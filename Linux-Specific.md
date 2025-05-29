@@ -146,6 +146,51 @@
         gnome-software
       ];
 
+      # My extensions and extras
+  
+      # Gnome Extras
+      gnome-tweaks   
+      gnome-extension-manager
+      gnome-software # For flatpaks
+      gradience # Gnome adwaita theming
+      alacarte
+      nautilus-open-any-terminal
+      lm_sensors # For freon
+            # Gnome extensions 
+            gnomeExtensions.desktop-cube
+            gnomeExtensions.logo-menu
+            gnomeExtensions.dash-to-dock
+            gnomeExtensions.compiz-windows-effect
+            gnomeExtensions.compiz-alike-magic-lamp-effect
+            gnomeExtensions.extension-list
+            gnomeExtensions.blur-my-shell
+            gnomeExtensions.freon
+            gnomeExtensions.impatience
+            gnomeExtensions.just-perfection
+            gnomeExtensions.media-controls
+            gnomeExtensions.top-bar-organizer
+            gnomeExtensions.appindicator
+            gnomeExtensions.user-avatar-in-quick-settings
+
+
+      ## END OF GNOME ##
+
+      ## Same shit above but for xfce ##
+
+      # Xfce
+      environment.xfce.excludePackages = with pkgs.xfce; [
+        mousepad
+        parole
+        ristretto
+        xfce4-appfinder
+        ## xfce4-notifyd
+        ## xfce4-screenshooter
+        ## xfce4-session
+        ## xfce4-settings
+        xfce4-taskmanager
+        xfce4-terminal 
+        thunar
+      ];
 
 
 
