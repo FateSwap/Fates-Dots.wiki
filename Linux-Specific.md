@@ -80,6 +80,72 @@
 
         # Make Nix override global | any programs that depend on package will use custom instead
         # From https://nlewo.github.io/nixos-manual-sphinx/configuration/customizing-packages.xml.html 
-        ## NEXT ##
+
+        ## Copy below for gnome with gdm and less bloat
+
+        # GDM ( need for gnome lock screen
+        displayManager.gdm = {
+         enable = true;
+         wayland = true;
+        };
+
+        # Desktop Manager (contains desktop enviorments)
+        desktopManager = {
+ 
+        # Gnome with fixed scaling 
+        gnome = {
+          enable = true;
+          extraGSettingsOverridePackages = [ pkgs.mutter ];
+          extraGSettingsOverrides = ''
+            [org.gnome.mutter]
+            experimental-features=['scale-monitor-framebuffer']
+          '';
+        };
+       };
+
+       ## Put near end of nix conf preferably
+       # Gnome
+       environment.gnome.excludePackages = with pkgs; [
+        orca
+        # evince
+        # file-roller
+        geary
+        # gnome-disk-utility
+        # gnomeExtensions
+        # adwaita-icon-theme
+        # nixos-background-info
+        # gnome-backgrounds
+        # gnome-bluetooth
+        # gnome-color-manager
+        # gnome-control-center
+        # gnomeExtensions
+        gnome-tour # GNOME Shell detects the .desktop file on first log-in.
+        gnome-user-docs
+        # baobab
+        epiphany
+        # gnome-text-editor
+        gnome-calculator
+        gnome-calendar
+        gnome-characters
+        gnome-clocks
+        # gnome-console
+        gnome-contacts
+        # gnome-font-viewer
+        # gnome-logs
+        gnome-maps
+        gnome-music
+        # gnome-system-monitor
+        gnome-weather
+        # loupe
+        # nautilus
+        gnome-connections
+        simple-scan
+        snapshot
+        totem
+        yelp
+        gnome-software
+      ];
+
+
 
 
