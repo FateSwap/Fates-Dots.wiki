@@ -36,17 +36,16 @@
         # More info available at https://linuxsimply.com/bash-scripting-tutorial/conditional-statements/if/check-if-directory-exists/
         
         # Call one script from another
-        #!/usr/bin/env sh
+                #!/usr/bin/env sh
 
-        # This just exists
-        echo "This is test 1"
+                # This just exists
+                echo "This is test 1"
 
-        # Figures out where the hell you are
-        SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
+                # Figures out where the hell you are
+                SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
-        # Executes 2nd script
-        source $SCRIPT_DIR/test2.sh
-
+                # Executes 2nd script
+                source $SCRIPT_DIR/test2.sh
         ## NEXT ##
 
 # Vim/Nvim ![image](https://github.com/user-attachments/assets/dd96f68a-2755-4097-8396-196b73417d66)
