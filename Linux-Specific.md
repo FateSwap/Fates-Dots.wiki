@@ -210,5 +210,18 @@
         thunar
       ];
 
+# Bazzite Quirks
+      # Setting up Winboat
+      
+      # Installs docker on system level
+      rpm-ostree install docker docker-compose
 
+      # Enable docker services
+      sudo systemctl --now enable docker.service containerd.service
+      
+      # Adds user to docker group ( will probably have to make the group )
+      sudo usermod -aG docker $USER
+
+      # Extra Troubleshooting
+      https://www.answeroverflow.com/m/1429600137428336710
 
