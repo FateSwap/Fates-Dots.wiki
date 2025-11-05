@@ -222,6 +222,21 @@
       # Adds user to docker group ( will probably have to make the group )
       sudo usermod -aG docker $USER
 
+      # Extra Steps ( taken from link below )
+      if it says you arent added to the docker group and docker daemon isnt running do this
+      | sudo systemctl enable --now docker.socket |
+
+      then for the group issue
+      type | getent group docker |
+      and copy what gets printed you might need it
+      then type | sudo nano /etc/group |
+      look for a line that starts with docker:x:
+      if its not there make a new line and paste what you copied
+      then at the end of that line add your username
+      EX: docker:x:999:Billy_Bob99
+      Save it by pressing Ctrl+O, Enter, Ctrl+X then restart your pc
+      open up winboat and all should work 🙂
+
       # Extra Troubleshooting
       https://www.answeroverflow.com/m/1429600137428336710
 
