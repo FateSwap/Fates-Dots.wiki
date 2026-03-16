@@ -240,3 +240,24 @@
       # Extra Troubleshooting
       https://www.answeroverflow.com/m/1429600137428336710
 
+# Arch Linux with Bazzite Kernel ( Light controls for Asus Flow Z13 2025 ) 
+      # Setup
+    
+      # Install arch or arch based distro ( Cachy, Endeavour, etc. ) 
+
+      # Download and build an AUR help ( yay | paru | some bullshit like that )
+
+      # Kernel Download ( As seen here | https://github.com/bazzite-org/kernel-bazzite )
+      yay -S linux-bazzite-bin
+
+      # Update Grub ( Using this as reference | https://www.siberoloji.com/how-to-install-a-custom-linux-kernel-on-arch-linux/ )
+      sudo grub-mkconfig -o /boot/grub/grub.cfg
+
+      # Download Handheld Daemon like it says for arch ( AUR | https://github.com/hhd-dev/hhd )
+      yay -S hhd adjustor hhd-ui
+
+      # Should work after that, should. Might need to reboot, idk man I just work here
+
+
+
+
