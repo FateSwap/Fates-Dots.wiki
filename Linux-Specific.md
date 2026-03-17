@@ -256,6 +256,9 @@
       # Download Handheld Daemon like it says for arch ( AUR | https://github.com/hhd-dev/hhd )
       yay -S hhd adjustor hhd-ui
 
+      # Whatever the fuck this is
+      sudo systemctl enable hhd@$(whoami)
+
       # Should work after that, should. Might need to reboot, idk man I just work here
 
 
